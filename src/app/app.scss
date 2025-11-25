@@ -1,0 +1,31 @@
+:host {
+  display: block;
+  background: #cce7ff; /* LIGHT BLUE */
+  min-height: 100vh;
+  padding-top: 40px;
+}
+.digital-board {
+  width: 200px;
+  margin: 0 auto 15px auto;
+  padding: 10px 20px;
+  background: #000;
+  border-radius: 10px;
+  text-align: center;
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: space-between;
+}
+
+.digital-board .msg {
+  font-size: 22px;
+}
+
+.digital-board .time {
+  font-size: 22px;
+  color: #00ffea;
+}
+

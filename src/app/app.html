@@ -1,0 +1,43 @@
+<h1 style="text-align:center; color:black;">Traffic Signal System</h1>
+
+<!-- DIGITAL BOARD -->
+<div class="digital-board">
+  <span class="msg">
+    {{
+      activeColor() === 'red' ? 'STOP' :
+      activeColor() === 'yellow' ? 'READY' :
+      'GO'
+    }}
+  </span>
+
+  <span class="time">{{ timer() }}s</span>
+</div>
+
+<!-- Traffic Signal Card -->
+<div style="text-align:center;">
+  <app-signal-light
+    [currentColor]="activeColor()"
+    (colorChange)="updateColor($event)">
+  </app-signal-light>
+</div>
+
+<!-- Toggle Button BELOW the card -->
+<div style="text-align:center; margin-top:20px;">
+  <button
+    (click)="toggleMode()"
+    style="
+      padding:12px 30px;
+      font-size:16px;
+      border-radius:8px;
+      background:#1e1e1e;
+      color:white;
+      border:none;
+      cursor:pointer;
+      transition:0.2s;">
+    {{ isAutoMode() ? 'Switch to Manual Mode' : 'Switch to Auto Mode' }}
+  </button>
+</div>
+
+<div style="text-align:center; margin-top:15px; color:black;">
+  Current Light: {{ activeColor() }}
+</div>
